@@ -1,0 +1,20 @@
+{
+  "name": "ormar",
+  "package": "ormar",
+  "version": "1.0.0",
+  "title": "مكتبة ormar — ORM غير متزامن للغة APL",
+  "description": "ORM غير متزامن. كلمات عربية للغة APL تلف حزمة ormar.",
+  "entry": "ormar_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ormar"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ormar"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ormar"
+}
