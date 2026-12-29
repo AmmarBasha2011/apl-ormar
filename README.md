@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة ormar للغة APL
 
 ORM غير متزامن. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ormar`.
